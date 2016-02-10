@@ -90,7 +90,7 @@ This section defines keyboard shortcuts definitions. Use `MOD1-MOD2-KEY` format.
 
 Valid key modifiers: `Shift, Ctrl, Alt, Super`
 
-PyWO uses key names used by [python-xlib](http://python-xlib.sourceforge.net/).
+PyWO uses key names used by [python-xlib](http://python-xlib.sourceforge.net/). Most of the accessory key names are defined in this file (take away the leading "XK_" from each entry): [Xlib/keysymdef/miscellany.py](http://sourceforge.net/p/python-xlib/code/HEAD/tree/trunk/Xlib/keysymdef/miscellany.py)
 
 
 ### `float` ###
