@@ -38,7 +38,7 @@ How Capslock state should be treated. **Work's only in the `/trunk` version!**
 
 Some windows (for example terminals) can be resized only using incremental steps. This option define if window's gravity should be inverted when window was resized by Window Manager on grid action.
 
-![http://kosciak.blox.pl/resource/PyWO_invert_on_resize.png](http://kosciak.blox.pl/resource/PyWO_invert_on_resize.png)
+![](https://github.com/agwells/pywo/blob/wiki/pics/PyWO_invert_on_resize.png)
 
 > `invert_on_resize = yes` - invert window's gravity **(default)**
 
@@ -49,7 +49,7 @@ Some windows (for example terminals) can be resized only using incremental steps
 
 Behaviour of diagonal movement/resizing.
 
-![http://kosciak.blox.pl/resource/PyWO_vertical_first.png](http://kosciak.blox.pl/resource/PyWO_vertical_first.png)
+![](https://github.com/agwells/pywo/blob/wiki/pics/PyWO_vertical_first.png)
 
 > `vertical_first = yes` - First try to move/resize vertically, then horizontally **(default)**
 
@@ -191,7 +191,7 @@ List of ignored actions for this section.
 
 Direction of move, expand, shrink actions. You can use one of the predefined directions: `TOP_LEFT, TOP, TOP_RIGHT, LEFT, MIDDLE, RIGHT, BOTTOM_LEFT, BOTTOM, BOTTOM_RIGHT` or define your own direction by providing values for percentage of x and y.
 
-![http://kosciak.blox.pl/resource/PyWO_directions.png](http://kosciak.blox.pl/resource/PyWO_directions.png)
+![](https://github.com/agwells/pywo/blob/wiki/pics/PyWO_directions.png)
 
 ```
 direction = RIGHT
